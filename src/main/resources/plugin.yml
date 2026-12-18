@@ -1,0 +1,13 @@
+name: Portal3D
+version: 1.0.0
+main: pl.poznajwagrowiec.portal3d.Portal3D
+api-version: '1.21'
+softdepend: [getCase]
+commands:
+  portal3d:
+    description: Test animacji portalu 3D
+    usage: /portal3d
+    permission: portal3d.admin
+permissions:
+  portal3d.admin:
+    default: op
